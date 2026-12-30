@@ -182,14 +182,14 @@ const items=[["n57", "c", "باكت شوكولاتة ميني", "Mini chocolate 
 ["5R", "b", "بروتين بار", "Protein Bar", "50", ""],
 ["14", "b", "بروتين بايتس", "Protein bites", "25 للقطعة، 300 للعلبة", ""],
 ["4", "m", "كابتشينو بندق وكراميل", "Hazelnut caramel cappuccino", "20 للباكت", ""],
-["n1", "c", "شوكولاتة ستيفيا دارك بالبندق", "Stevia dark hazelnut bar", "", ""],
-["n3", "c", "شوكولاتة ستيفيا ميلك بالفراولة", "Stevia milk strawberry bar", "", ""],
-["n4", "c", "شوكولاتة ستيفيا ميلك بالفستق", "Stevia milk pistachio bar", "", ""],
-["n35", "c", "شوكولاتة ستيفيا ميلك بالعسل واللوز", "Stevia honey almond bar", "", ""],
-["n41", "c", "شوكولاتة ستيفيا دارك", "Stevia dark bar", "", ""],
-["n45", "c", "شوكولاتة ستيفيا ميلك بكريمة البندق", "Stevia hazelnut cream bar", "", ""],
-["n59", "c", "شوكولاتة ستيفيا ميلك", "Stevia milk bar", "", ""],
-["n11", "c", "شوكولاتة ستيفيا بالكنافة والفستق", "Stevia pistachio kunafa bar", "", ""],
+["n1", "c", "شوكولاتة ستيفيا دارك بالبندق", "Stevia dark hazelnut bar", "100 للقطعة", ""],
+["n3", "c", "شوكولاتة ستيفيا ميلك بالفراولة", "Stevia milk strawberry bar", "100 للقطعة", ""],
+["n4", "c", "شوكولاتة ستيفيا ميلك بالفستق", "Stevia milk pistachio bar", "100 للقطعة", ""],
+["n35", "c", "شوكولاتة ستيفيا ميلك بالعسل واللوز", "Stevia honey almond bar", "100 للقطعة", ""],
+["n41", "c", "شوكولاتة ستيفيا دارك", "Stevia dark bar", "100 للقطعة", ""],
+["n45", "c", "شوكولاتة ستيفيا ميلك بكريمة البندق", "Stevia hazelnut cream bar", "100 للقطعة", ""],
+["n59", "c", "شوكولاتة ستيفيا ميلك", "Stevia milk bar", "100 للقطعة", ""],
+["n11", "c", "شوكولاتة ستيفيا الصغيرة بالكنافة والفستق", "Mini Stevia pistachio kunafa bar", "75 للقطعة، 600 للعلبة", ""],
 ["n20", "c", "كيس ستيفيا وايت بالفراولة", "Stevia white strawberry bites", "", ""],
 ["n27", "c", "كيس ستيفيا بالقهوة", "Stevia coffee bites", "", ""],
 ["n32", "c", "كيس ستيفيا بالمكسرات", "Stevia nut bites", "", ""],
@@ -198,7 +198,7 @@ const items=[["n57", "c", "باكت شوكولاتة ميني", "Mini chocolate 
 ["n44", "c", "كيس ستيفيا بالبندق", "Stevia hazelnut bites", "", ""],
 ["n49", "c", "كيس ستيفيا باللوز", "Stevia almond bites", "", ""],
 ["n54", "c", "كيس ستيفيا دارك", "Stevia dark bites", "", ""],
-["n14", "k", "ويفر Rave بدون سكر", "Rave sugar-free wafer", "", ""],
+["n14", "k", "ويفر Rave بدون سكر", "Rave sugar-free wafer", "90 للعلبة", ""],
 ["n16", "k", "بسكويت شوفان كلاسيك", "Classic oat biscuits", "", ""],
 ["n37", "k", "بسكويت شوفان بالزبيب", "Raisin oat biscuits", "", ""],
 ["n46", "k", "بسكويت شوفان بالكاجو", "Cashew oat biscuits", "", ""],
@@ -206,12 +206,12 @@ const items=[["n57", "c", "باكت شوكولاتة ميني", "Mini chocolate 
 ["n55", "j", "هريس فراولة", "Strawberry purée", "", ""],
 ["n15", "o", "صوص فراولة", "Strawberry sauce", "", ""],
 ["n40", "o", "صوص بيج تيستي", "Big Tasty sauce", "", ""],
-["n28", "m", "جلي فيردي", "Verde jelly", "", ""],
-["n39", "m", "سبرتز بخاخ طهي", "Spritz cooking spray", "", ""]];
+["n28", "m", "جلي فيردي", "Verde jelly", "40", ""],
+["n39", "m", "سبرتز بخاخ طهي", "Spritz cooking spray", "200", ""]];
 const social=[["Facebook","https://www.facebook.com/share/1EyeQPFtbP/"],["TikTok","https://www.tiktok.com/@healthycorner7"],["Instagram","https://www.instagram.com/hea.lthycorner"]];
 // =======================
-const T={ar:{tag:"أكل صحي، حياة سعيدة",ph:"ابحث عن منتج...",count:n=>`${n} منتج`,noRes:"لا يوجد نتائج",noResS:"جرب كلمة تانية أو اختار قسم تاني",order:"اطلب",ask:"اسأل عن السعر",add:"أضف للطلب",added:"تمت الإضافة للطلب",cart:"طلبك",empty:"الطلب فاضي لسه",emptyS:"اختار منتجاتك واضغط أضف للطلب",clear:"مسح الكل",note:"ملاحظات: العنوان، المواعيد، طريقة الاستلام...",total:"الإجمالي",plusQ:"+ في منتجات بدون سعر، هنأكدها معاك",send:"أرسل الطلب على واتساب",remove:"حذف",contains:"يحتوي على:",cur:"ج.م",single:"قطاعي",whole:"جملة",ft:"الأسعار بالجنيه المصري. الطلب والاستفسار عبر واتساب.",hello:"أهلاً",msgStart:"عايز أطلب:",msgNote:"ملاحظات",msgTotal:"الإجمالي:",msgAsk:"(اسأل عن السعر)"},
-en:{tag:"Healthy Food, Happy Life",ph:"Search products...",count:n=>`${n} products`,noRes:"No results",noResS:"Try another word or category",order:"Order",ask:"Ask for price",add:"Add to order",added:"Added to your order",cart:"Your order",empty:"Your order is empty",emptyS:"Pick products and tap Add to order",clear:"Clear all",note:"Notes: address, timing, pickup...",total:"Total",plusQ:"+ items without price will be confirmed with you",send:"Send order on WhatsApp",remove:"Remove",contains:"Contains:",cur:"EGP",single:"Single",whole:"Wholesale",ft:"Prices in EGP. Order & ask via WhatsApp.",hello:"Hello",msgStart:"I'd like to order:",msgNote:"Notes",msgTotal:"Total:",msgAsk:"(ask for price)"}};
+const T={ar:{tag:"أكل صحي، حياة سعيدة",ph:"ابحث عن منتج...",count:n=>`${n} منتج`,noRes:"لا يوجد نتائج",noResS:"جرب كلمة تانية أو اختار قسم تاني",order:"اطلب",ask:"اسأل عن السعر",add:"أضف للطلب",added:"تمت الإضافة للطلب",cart:"طلبك",empty:"الطلب فاضي لسه",emptyS:"اختار منتجاتك واضغط أضف للطلب",clear:"مسح الكل",note:"ملاحظات: العنوان، المواعيد، طريقة الاستلام...",total:"الإجمالي",plusQ:"+ في منتجات بدون سعر، هنأكدها معاك",send:"أرسل الطلب على واتساب",remove:"حذف",contains:"يحتوي على:",cur:"ج.م",single:"قطعة",whole:"علبة",ft:"الأسعار بالجنيه المصري. الطلب والاستفسار عبر واتساب.",hello:"أهلاً",msgStart:"عايز أطلب:",msgNote:"ملاحظات",msgTotal:"الإجمالي:",msgAsk:"(اسأل عن السعر)"},
+en:{tag:"Healthy Food, Happy Life",ph:"Search products...",count:n=>`${n} products`,noRes:"No results",noResS:"Try another word or category",order:"Order",ask:"Ask for price",add:"Add to order",added:"Added to your order",cart:"Your order",empty:"Your order is empty",emptyS:"Pick products and tap Add to order",clear:"Clear all",note:"Notes: address, timing, pickup...",total:"Total",plusQ:"+ items without price will be confirmed with you",send:"Send order on WhatsApp",remove:"Remove",contains:"Contains:",cur:"EGP",single:"Piece",whole:"Box",ft:"Prices in EGP. Order & ask via WhatsApp.",hello:"Hello",msgStart:"I'd like to order:",msgNote:"Notes",msgTotal:"Total:",msgAsk:"(ask for price)"}};
 const AL={كرفس:"celery",بيض:"eggs",خردل:"mustard",جلوتين:"gluten",لاكتوز:"lactose"};
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
@@ -223,6 +223,7 @@ const unitEn=u=>u.replace("للبار","per bar").replace("للكيس","per bag"
 const parts=x=>x[4]?x[4].split("،").map(t=>t.trim()):[];
 const pnum=p=>parseFloat(p);
 const punit=p=>{const n=p.split(" ")[0],u=p.slice(n.length).trim();return a()?u:unitEn(u)};
+const unitLabel=p=>{const u=punit(p);return a()?u.replace(/^لل/,""):u.replace(/^per\s+/i,"")};
 const nm=x=>x[2+(a()?0:1)];
 const alls=x=>x[5]?(a()?x[5]:x[5].split("،").map(w=>AL[w]||w).join(", ")):"";
 const fmt=n=>n.toLocaleString("en-EG");
@@ -230,9 +231,9 @@ function priceHTML(x,i){
  const ps=parts(x),t=L();
  if(!ps.length)return `<span class="ask">${t.ask}</span>`;
  if(ps.length<2)return `<span class="price"><b>${ps[0].split(" ")[0]}</b> ${t.cur} <span>${punit(ps[0])}</span></span>`;
- return `<div class="opts">`+ps.map((p,j)=>`<label><input type="radio" name="q${i}" value="${j}" ${j?"":"checked"}><span>${[t.single,t.whole][j]||j+1}: <b>${p.split(" ")[0]}</b> ${t.cur} <span class="u">${punit(p)}</span></span></label>`).join("")+`</div>`;
+ return `<div class="opts">`+ps.map((p,j)=>`<label><input type="radio" name="q${i}" value="${j}" ${j?"":"checked"}><span>${unitLabel(p)||[t.single,t.whole][j]||j+1}: <b>${p.split(" ")[0]}</b> ${t.cur} <span class="u">${punit(p)}</span></span></label>`).join("")+`</div>`;
 }
-function waHref(x,o){const ps=parts(x),t=L();return wa((a()?"عايز أطلب: ":"I'd like to order: ")+nm(x)+(ps.length&&o!=null?` - ${(ps.length>1?(o==0?t.single:t.whole):t.single)}: ${ps[o].split(" ")[0]} ${t.cur} ${punit(ps[o])}`:""))}
+function waHref(x,o){const ps=parts(x),t=L();return wa((a()?"عايز أطلب: ":"I'd like to order: ")+nm(x)+(ps.length&&o!=null?` - ${unitLabel(ps[o])||[t.single,t.whole][o]||t.single}: ${ps[o].split(" ")[0]} ${t.cur} ${punit(ps[o])}`:""))}
 const waIcon=`<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>`;
 const plus=`<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>`,minus=`<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>`,trash=`<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>`;
 function card(x,i){const t=L(),ps=parts(x);
@@ -259,13 +260,13 @@ function drawCart(){
  $("fab").classList.toggle("show",ls.length>0);
  if(!ls.length){$("lines").innerHTML=`<div class="cempty"><b>${t.empty}</b><br>${t.emptyS}</div>`;$("sum").innerHTML="";return}
  $("lines").innerHTML=ls.map((c,j)=>{const p=c.ps[c.o],u=p?punit(p):"";
- return `<div class="line"><div><div class="n">${esc(nm(c.x))}</div>${p&&u?`<div class="u">${c.ps.length>1?([t.single,t.whole][c.o]||"")+" · ":""}${u}</div>`:""}<div class="q"><button data-a="m" data-j="${j}" aria-label="-">${minus}</button><b>${c.n}</b><button data-a="p" data-j="${j}" aria-label="+">${plus}</button><button class="rm" data-a="x" data-j="${j}" aria-label="${t.remove}">${trash}</button></div></div><div class="tot">${p?fmt(pnum(p)*c.n)+" "+t.cur:t.ask}</div></div>`}).join("");
+ return `<div class="line"><div><div class="n">${esc(nm(c.x))}</div>${p&&u?`<div class="u">${c.ps.length>1?unitLabel(p)+" · ":""}${u}</div>`:""}<div class="q"><button data-a="m" data-j="${j}" aria-label="-">${minus}</button><b>${c.n}</b><button data-a="p" data-j="${j}" aria-label="+">${plus}</button><button class="rm" data-a="x" data-j="${j}" aria-label="${t.remove}">${trash}</button></div></div><div class="tot">${p?fmt(pnum(p)*c.n)+" "+t.cur:t.ask}</div></div>`}).join("");
  const tot=ls.reduce((s,c)=>s+(c.ps[c.o]?pnum(c.ps[c.o])*c.n:0),0),some=ls.some(c=>!c.ps[c.o]);
  $("sum").innerHTML=`<div>${t.total}${some?`<small>${t.plusQ}</small>`:""}</div><span>${fmt(tot)} ${t.cur}</span>`;
 }
 function orderText(){
  const t=L();let s=t.msgStart+"\n";
- cartLines().forEach(c=>{const p=c.ps[c.o];s+=`- ${nm(c.x)}${c.ps.length>1?` (${c.o==0?t.single:t.whole})`:""} ×${c.n} = ${p?fmt(pnum(p)*c.n)+" "+t.cur:t.msgAsk}\n`});
+ cartLines().forEach(c=>{const p=c.ps[c.o];s+=`- ${nm(c.x)}${c.ps.length>1?` (${unitLabel(p)})`:""} ×${c.n} = ${p?fmt(pnum(p)*c.n)+" "+t.cur:t.msgAsk}\n`});
  const tot=cart.reduce((s,c)=>{const p=parts(items[c.i])[c.o];return s+(p?pnum(p)*c.n:0)},0);
  s+=`${t.msgTotal} ${fmt(tot)} ${t.cur}\n`;const n=$("note").value.trim();if(n)s+=`${t.msgNote}: ${n}`;return s}
 function openCart(v){$("cart").classList.toggle("on",v);$("ov").classList.toggle("on",v);$("cart").setAttribute("aria-hidden",!v);document.body.classList.toggle("in",v);document.body.style.overflow=v&&innerWidth<640?"hidden":""}
