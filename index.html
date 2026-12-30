@@ -233,7 +233,7 @@ function priceHTML(x,i){
  if(ps.length<2)return `<span class="price"><b>${ps[0].split(" ")[0]}</b> ${t.cur} <span>${punit(ps[0])}</span></span>`;
  return `<div class="opts">`+ps.map((p,j)=>`<label><input type="radio" name="q${i}" value="${j}" ${j?"":"checked"}><span>${unitLabel(p)||[t.single,t.whole][j]||j+1}: <b>${p.split(" ")[0]}</b> ${t.cur} <span class="u">${punit(p)}</span></span></label>`).join("")+`</div>`;
 }
-function waHref(x,o){const ps=parts(x),t=L();return wa((a()?"عايز أطلب: ":"I'd like to order: ")+nm(x)+(ps.length&&o!=null?` - ${unitLabel(ps[o])||[t.single,t.whole][o]||t.single}: ${ps[o].split(" ")[0]} ${t.cur} ${punit(ps[o])}`:""))}
+function waHref(x,o){const ps=parts(x);return wa((a()?"عايز أطلب: ":"I'd like to order: ")+nm(x)+(ps.length&&o!=null?` - ${unitLabel(ps[o])?unitLabel(ps[o])+": ":""}${ps[o].split(" ")[0]} ${L().cur} ${punit(ps[o])}`:""))}
 const waIcon=`<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>`;
 const plus=`<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>`,minus=`<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>`,trash=`<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>`;
 function card(x,i){const t=L(),ps=parts(x);
